@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SoundCloudApp/SoundCloudApp.vcxproj" Id="82b226a9-08e6-4df3-85b1-1bb9138a064b" />
+</Solution>

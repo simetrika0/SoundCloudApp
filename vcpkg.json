@@ -1,0 +1,29 @@
+{
+  "name": "soundcloud-app",
+  "version-string": "1.0.0",
+  "description": "Native Windows C++20 SoundCloud Desktop Player (Win32 + OpenGL2 + Dear ImGui + FFmpeg + miniaudio)",
+  "dependencies": [
+    {
+      "name": "imgui",
+      "default-features": false,
+      "features": [
+        "win32-binding",
+        "opengl2-binding",
+        "freetype"
+      ]
+    },
+    "curl",
+    {
+      "name": "ffmpeg",
+      "default-features": false,
+      "features": [
+        "avcodec",
+        "avformat",
+        "swresample"
+      ]
+    },
+    "miniaudio",
+    "nlohmann-json",
+    "stb"
+  ]
+}

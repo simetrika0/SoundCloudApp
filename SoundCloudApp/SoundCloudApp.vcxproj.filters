@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="core">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A201}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="platform">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A202}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="audio">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A203}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="soundcloud">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A204}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ui">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A205}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="resources">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A206}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="core\AppState.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="core\Logger.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="platform\Window.cpp">
+      <Filter>platform</Filter>
+    </ClCompile>
+    <ClCompile Include="platform\ImGuiManager.cpp">
+      <Filter>platform</Filter>
+    </ClCompile>
+    <ClCompile Include="platform\DiscordRpc.cpp">
+      <Filter>platform</Filter>
+    </ClCompile>
+    <ClCompile Include="platform\MediaControls.cpp">
+      <Filter>platform</Filter>
+    </ClCompile>
+    <ClCompile Include="audio\AudioEngine.cpp">
+      <Filter>audio</Filter>
+    </ClCompile>
+    <ClCompile Include="audio\HlsDecoder.cpp">
+      <Filter>audio</Filter>
+    </ClCompile>
+    <ClCompile Include="soundcloud\HttpClient.cpp">
+      <Filter>soundcloud</Filter>
+    </ClCompile>
+    <ClCompile Include="soundcloud\SoundCloudClient.cpp">
+      <Filter>soundcloud</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\TextureCache.cpp">
+      <Filter>ui</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\UIManager.cpp">
+      <Filter>ui</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="core\Logger.hpp">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="core\Config.hpp">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="core\AppState.hpp">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="platform\Window.hpp">
+      <Filter>platform</Filter>
+    </ClInclude>
+    <ClInclude Include="platform\ImGuiManager.hpp">
+      <Filter>platform</Filter>
+    </ClInclude>
+    <ClInclude Include="platform\DiscordRpc.hpp">
+      <Filter>platform</Filter>
+    </ClInclude>
+    <ClInclude Include="platform\MediaControls.hpp">
+      <Filter>platform</Filter>
+    </ClInclude>
+    <ClInclude Include="audio\RingBuffer.hpp">
+      <Filter>audio</Filter>
+    </ClInclude>
+    <ClInclude Include="audio\AudioEngine.hpp">
+      <Filter>audio</Filter>
+    </ClInclude>
+    <ClInclude Include="audio\HlsDecoder.hpp">
+      <Filter>audio</Filter>
+    </ClInclude>
+    <ClInclude Include="soundcloud\HttpClient.hpp">
+      <Filter>soundcloud</Filter>
+    </ClInclude>
+    <ClInclude Include="soundcloud\SoundCloudClient.hpp">
+      <Filter>soundcloud</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\TextureCache.hpp">
+      <Filter>ui</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\UIManager.hpp">
+      <Filter>ui</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h">
+      <Filter>resources</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="SoundCloudApp.rc">
+      <Filter>resources</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="resources\app.ico">
+      <Filter>resources</Filter>
+    </Image>
+  </ItemGroup>
+</Project>
